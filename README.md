@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**Ranjeetkurmi/Ranjeetkurmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ranjeet Kurmi 👋
 
-Here are some ideas to get you started:
+### Java Backend Developer | Spring Boot | Microservices
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Java Backend Developer with professional experience in building enterprise applications using Java, Spring Boot and Microservices.
+
+I enjoy solving backend engineering problems, building REST APIs and exploring modern technologies.
+
+🌐 **Portfolio:** https://animated-rolypoly-997eff.netlify.app/
+
+💼 **LinkedIn:** https://www.linkedin.com/in/ranjeetkurmi/
+
+💻 **GitHub:** https://github.com/Ranjeetkurmi
+
+### Technical Skills
+- Java, Spring Boot, Spring Framework
+- REST APIs, Microservices
+- MySQL, JPA, Hibernate
+- Docker, Kubernetes, Helm
+- Git, Maven, Jenkins
+- AWS, Linux
+
+### Currently Learning
+- Generative AI
+- Spring AI
+- RAG and AI Agents
+
+### Featured Projects
+Coming soon: Employee Management API, Microservices Application and Gaura Real Estate CRM.
