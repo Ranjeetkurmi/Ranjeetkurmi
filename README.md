@@ -14,6 +14,8 @@ I enjoy solving backend engineering problems, building REST APIs and exploring m
 
 💻 **GitHub:** https://github.com/Ranjeetkurmi
 
+📄 **Resume:** [View My Resume](./Ranjeet_Kurmi_Java_Backend_Developer.pdf)
+
 ### Technical Skills
 - Java, Spring Boot, Spring Framework
 - REST APIs, Microservices
