@@ -1,33 +1,40 @@
-## Hi there 👋
-
 # Hi, I'm Ranjeet Kurmi 👋
 
 ### Java Backend Developer | Spring Boot | Microservices
 
-I am a Java Backend Developer with professional experience in building enterprise applications using Java, Spring Boot and Microservices.
+Java Backend Developer with **3.9 years of IT experience**, specializing in building backend applications, REST APIs and microservices using Java and Spring Boot.
 
-I enjoy solving backend engineering problems, building REST APIs and exploring modern technologies.
+I enjoy solving backend engineering problems, improving application performance and exploring modern technologies.
 
-🌐 **Portfolio:** https://animated-rolypoly-997eff.netlify.app/
+### 🌐 Connect With Me
 
-💼 **LinkedIn:** https://www.linkedin.com/in/ranjeetkurmi/
+- **Portfolio:** [Visit Portfolio](https://animated-rolypoly-997eff.netlify.app/)
+- **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/ranjeetkurmi/)
+- **GitHub:** [View My GitHub](https://github.com/Ranjeetkurmi)
+- **Resume:** [View My Resume (PDF)](https://github.com/Ranjeetkurmi/Resume/blob/main/Ranjeet_Kurmi_Java_Backend_Developer.pdf)
+- **Email:** [Contact Me](mailto:rkumargh55@gmail.com)
 
-💻 **GitHub:** https://github.com/Ranjeetkurmi
+### 🛠️ Technical Skills
 
-📄 **Resume:** [View My Resume](./Ranjeet_Kurmi_Java_Backend_Developer.pdf)
+- **Languages:** Java, SQL
+- **Backend:** Spring Boot, Spring Framework, JPA, Hibernate, REST APIs
+- **Databases:** MySQL, Cassandra
+- **Messaging:** Kafka
+- **DevOps & Cloud:** Docker, Kubernetes, Helm, Jenkins, AWS
+- **Monitoring:** Grafana, Prometheus
+- **Testing:** JUnit
+- **Version Control:** Git
 
-### Technical Skills
-- Java, Spring Boot, Spring Framework
-- REST APIs, Microservices
-- MySQL, JPA, Hibernate
-- Docker, Kubernetes, Helm
-- Git, Maven, Jenkins
-- AWS, Linux
+### 📚 Currently Learning
 
-### Currently Learning
-- Generative AI
+- Generative AI and LLMs
 - Spring AI
-- RAG and AI Agents
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and MCP
 
-### Featured Projects
-Coming soon: Employee Management API, Microservices Application and Gaura Real Estate CRM.
+### 🚀 Featured Projects
+
+- Gaura Real Estate CRM – Spring Boot-based property and enquiry management application.
+- Employee Management REST API – Java and Spring Boot.
+- Microservices Application – Exploring microservices architecture and communication.
+
